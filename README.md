@@ -1,36 +1,81 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Benevolent Webapp
+
+A modern Next.js web application template with TypeScript and Tailwind CSS, designed for scalable and responsive web apps.
+
+![Next.js](https://img.shields.io/badge/Next.js-14-black?style=flat\&logo=next.js)
+![TypeScript](https://img.shields.io/badge/TypeScript-Blue?style=flat\&logo=typescript)
+![Tailwind CSS](https://img.shields.io/badge/TailwindCSS-38B2AC?style=flat\&logo=tailwind-css)
+
+## Features
+
+* Component-based architecture
+* Dark/Light theme support
+* Responsive design
+* TypeScript for type safety
+* Tailwind CSS for styling
 
 ## Getting Started
 
-First, run the development server:
+### Prerequisites
+
+* Node.js >= 18.x
+* npm >= 9.x
+
+### Installation
+
+Clone the repository and install dependencies:
+
+```bash
+git clone <repo-url>
+cd benevolent-webapp-test
+npm install
+```
+
+Run the development server:
 
 ```bash
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open [http://localhost:3000](http://localhost:3000) to view the app in your browser.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Project Structure
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+```
+src/
+├── app/                    # Next.js App Router
+│   ├── globals.css        # Global styles
+│   ├── layout.tsx         # Root layout
+│   └── page.tsx           # Home page
+├── components/            # React components
+│   ├── ui/                # Reusable UI components
+│   ├── layout/            # Layout components
+│   └── sections/          # Page sections
+├── constants/             # App constants and data
+├── hooks/                 # Custom React hooks
+└── types/                 # TypeScript definitions
+```
 
-## Learn More
+## Scripts
 
-To learn more about Next.js, take a look at the following resources:
+* `npm run dev` – start development server
+* `npm run build` – build for production
+* `npm run start` – run production build
+* `npm run lint` – lint the codebase
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## Tech Stack
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+* **Framework**: Next.js 15
+* **Language**: TypeScript
+* **Styling**: Tailwind CSS
+* **Icons**: React Icons
 
-## Deploy on Vercel
+## Contributing
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+If you'd like to contribute, please fork the repository and create a pull request. For major changes, please open an issue first to discuss what you would like to change.
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+1. Fork the Project
+2. Create your Feature Branch (`git checkout -b feature/AmazingFeature`)
+3. Commit your Changes (`git commit -m 'Add some AmazingFeature'`)
+4. Push to the Branch (`git push origin feature/AmazingFeature`)
+5. Open a Pull Request
